@@ -1,5 +1,5 @@
 const text = [
-  "Ahoj Sofinko ❤️",
+  "Ahoj Sofinkoooo ❤️",
   "Mám na tebe jednu malou otázku, co děláš 14. února?",
   "Zrovna se nehraje hokej, tak jsem si říkal, jestli bys nechtěla být moje Valentýnka. ",
   "Tak co, budeš moje Valentýnka? "
@@ -69,3 +69,4 @@ noBtn.addEventListener("mouseleave", () => {
 noBtn.addEventListener("click", (e) => {
   e.preventDefault();
 });
+
