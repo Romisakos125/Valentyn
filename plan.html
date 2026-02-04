@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <title>Vyber si Valentýna ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card fade-in">
+  <h1>Jak by sis Valentýn představovala?</h1>
+  <p>Můžeš vybrat jednu nebo víc možností:</p>
+
+  <form action="https://formspree.io/f/xeezynqq" method="POST">
+
+    <div class="options">
+        <label class="option">
+        <input type="checkbox" name="plan[]" value="Kino">
+        ⚽ Když se zrovna nehraje hokej, můžeme koukat na fotbal
+      </label>
+      <label class="option">
+        <input type="checkbox" name="plan[]" value="Kino">
+        🏔️⛷️  Lyže
+      </label>
+      <label class="option">
+        <input type="checkbox" name="plan[]" value="Kino">
+        🎬 Kino
+      </label>
+      <label class="option">
+        <input type="checkbox" name="plan[]" value="Minigolf / delfíni">
+        🍺 Zajdem si na pívo
+      </label>
+      <label class="option">
+        <input type="checkbox" name="plan[]" value="Minigolf / delfíni">
+        ⛳ Minigolf
+      </label>
+      <label class="option">
+        <input type="checkbox" name="plan[]" value="Čínská restaurace">
+        🍝🍕 Italská restaurace
+      </label>
+
+      <label class="option">
+        <input type="checkbox" name="plan[]" value="Čínská restaurace">
+        🥢 Čínská restaurace
+      </label>
+
+      <label class="option">
+        <input type="checkbox" name="plan[]" value="Dáme si doma párek s hořčicí">
+        🌭 Dáme si doma párek s hořčicí
+      </label>
+
+      <label class="option">
+        <input type="checkbox" name="plan[]" value="Překvapení">
+        Haha nechám to na tobě (buď taky trošku kreativní)
+      </label>
+    </div>
+
+    <textarea name="poznamka" placeholder="Další připomínky" rows="3"></textarea>
+
+    <input type="hidden" name="_next" value="dekuji.html">
+
+  <button type="submit">Odeslat </button>
+</form>
+</div>
+
+</body>
+</html>
