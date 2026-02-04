@@ -74,7 +74,10 @@ button:hover {
   border: none;
   border-radius: 15px;
   padding: 10px 20px;
-  font-size: 16px;
+  width: 100%;        /* plná šířka karty */
+  max-width: 350px;   /* nepřekročí 350px */
+  padding: 20px;      /* větší plocha pro kliknutí */
+  font-size: 22px; 
   cursor: pointer;
 }
 
@@ -181,3 +184,4 @@ button[type="submit"]:hover {
     padding: 15px;
   }
 }
+
